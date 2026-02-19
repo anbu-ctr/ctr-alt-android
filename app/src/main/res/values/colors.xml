@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#60A5FA</color>
+    <color name="placeHolder">#94A3B8</color>
+    <color name="inputTextBackground">#CBD5E1</color>
+    <color name="primary_lightest">#DBEAFE</color>
+    <color name="chip_text_color">#64748B</color>
+    <color name="chip_background_color">#F1F5F9</color>
+    <color name="green_text">#16A34A</color>
+    <color name="red_text">#DC2626</color>
+    <color name="gray_text">#64748B</color>
+    <color name="present_background">#DCFCE7</color>
+    <color name="error_Background">#FEE2E2</color>
+    <color name="present_green">#33BC7E</color>
+    <color name="absent_red">#EF5350</color>
+</resources>
